@@ -1,0 +1,63 @@
+{
+    "expo": {
+        "name": "ConsultmyFinance",
+        "slug": "consultmyfinance",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/app-logo.png",
+        "userInterfaceStyle": "light",
+        "splash": {
+            "image": "./assets/app-logo.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#ffffff"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.consultmyfinance.app",
+            "associatedDomains": [
+                "applinks:consultmyfinance.com"
+            ]
+        },
+        "android": {
+            "package": "com.consultmyfinance.app",
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/app-logo.png",
+                "backgroundColor": "#ffffff"
+            },
+            "intentFilters": [
+                {
+                    "action": "VIEW",
+                    "autoVerify": true,
+                    "data": [
+                        {
+                            "scheme": "https",
+                            "host": "consultmyfinance.com",
+                            "pathPrefix": "/auth/action"
+                        }
+                    ],
+                    "category": [
+                        "BROWSABLE",
+                        "DEFAULT"
+                    ]
+                }
+            ]
+        },
+        "web": {
+            "bundler": "metro",
+            "output": "static",
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            "expo-router"
+        ],
+        "scheme": "consultmyfinance",
+        "platforms": [
+            "ios",
+            "android",
+            "web"
+        ]
+    }
+}
